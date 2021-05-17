@@ -1,0 +1,5 @@
+I decided to choose the CSS-garden assignment, inspired by [CSS Zen Garden](http://www.csszengarden.com/). We need to choose at least 2 restrictions and 1 context. For the restrictions I chose Apply SVG in shapes, masks and filters and No squares, rectangles, circles and triangles. For the context, I want to make use of the print-stylesheet. This way I can do whatever I want with the website without regarding printability (because the printed version will be more readable).
+
+For this week I want to experiment with shapes and animation. I chose the following poster and I want to make the sun rotate slowly. I also want the hangingman to fall down. Making shapes will be my biggest challenge, because I've never used this technique before.
+
+![Posters](https://github.com/InjuMichorius/CSS-Garden/blob/master/images/README%20images/week1.jpg)
