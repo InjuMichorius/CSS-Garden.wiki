@@ -1,8 +1,8 @@
 # Weeks
 
-[Week 1](https://github.com/InjuMichorius/CSS-Garden/wiki/Week-1) 1️⃣
+[Week 1](https://github.com/InjuMichorius/CSS-Garden/wiki/Week-1) 📕
 
-[Week 2](https://github.com/InjuMichorius/CSS-Garden/wiki/Week-2) 2️⃣
+[Week 2](https://github.com/InjuMichorius/CSS-Garden/wiki/Week-2) 📙
 
 # CSS Techniques
 
