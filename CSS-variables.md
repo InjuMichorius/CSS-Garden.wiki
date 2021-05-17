@@ -7,9 +7,10 @@ Another cool thing you can do with css is creating variables and use them when s
     --gold: #e4bd34;
     --neptune: #419BB1;
 }
-
+```
 After you've declared the variable, you can use it like the example below. When changing the variable name, you also have to change the name in the element.
 
+```CSS
 body {
     background-color: var(--neptune);
 }
