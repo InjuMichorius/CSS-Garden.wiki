@@ -1,1 +1,20 @@
-Welcome to the CSS-Garden wiki!
+# CSS Techniques
+
+[CSS variables](https://github.com/InjuMichorius/CSS-Garden/wiki/CSS-variables) 🧠
+
+[Font-face](https://github.com/InjuMichorius/CSS-Garden/wiki/Font-face) 👁‍🗨
+
+[Fonts](https://github.com/InjuMichorius/CSS-Garden/wiki/Fonts) 🅰️
+
+[Keyframes](https://github.com/InjuMichorius/CSS-Garden/wiki/Keyframes) 🥳
+
+
+# Custom everything!
+
+[Favicon](https://github.com/InjuMichorius/CSS-Garden/wiki/Favicon) 🌆
+
+[Cursor](https://github.com/InjuMichorius/CSS-Garden/wiki/Cursor) 🖱️
+
+[Scrollbar](https://github.com/InjuMichorius/CSS-Garden/wiki/Scrollbar) ⌨️
+
+[Selection](https://github.com/InjuMichorius/CSS-Garden/wiki/Selection) 🧲
